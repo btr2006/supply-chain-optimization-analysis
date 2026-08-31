@@ -1,0 +1,6 @@
+Supplier_ID,Supplier_Name,Product_ID,Supplier_Cost,Lead_Time_Days,On_Time_Delivery_Rate,Defect_Rate,Minimum_Order_Quantity
+SUP-01,Tata Electronics Pvt Ltd,P101,6800.0,14,0.94,0.015,100
+SUP-02,Bharat Forge Engineering Ltd,P102,2400.0,10,0.88,0.035,250
+SUP-03,Reliance Petrochem Industries,P104,1350.0,7,0.96,0.01,500
+SUP-04,TCPL Packaging Solutions Ltd,P106,320.0,5,0.79,0.048,1000
+SUP-05,Samvardhana Motherson Systems,P107,9200.0,21,0.82,0.062,50
